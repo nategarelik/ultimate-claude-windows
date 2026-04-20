@@ -1,0 +1,40 @@
+{
+  "_comment": "Canonical list of plugins this config expects. Used by /optimize to verify everything is installed and current.",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "purpose": "Skill catalog — brainstorming, TDD, debugging, plan execution, code review",
+      "essential": true
+    },
+    {
+      "name": "vercel",
+      "purpose": "Vercel platform — Next.js, deployments, AI Gateway, marketplace, env vars",
+      "essential": true
+    },
+    {
+      "name": "expo",
+      "purpose": "Native mobile/Mac app development with Expo + React Native",
+      "essential": true
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "purpose": "Design intelligence — 50+ styles, palettes, font pairings, component patterns",
+      "essential": true
+    },
+    {
+      "name": "skill-creator",
+      "purpose": "Build and maintain custom skills",
+      "essential": true
+    },
+    {
+      "name": "agent-sdk-dev",
+      "purpose": "Build apps on the Claude Agent SDK",
+      "essential": true
+    },
+    {
+      "name": "context7",
+      "purpose": "Live library/framework documentation lookup — overrides stale training data",
+      "essential": true
+    }
+  ]
+}
